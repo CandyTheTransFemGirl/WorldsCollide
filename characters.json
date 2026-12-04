@@ -131,15 +131,18 @@
   {
     "name": "Gumball",
     "source": "The Amazing World of Gumball",
-    "healthType": "custom",
+    "healthType": "hearts",
     "startingHealth": 5,
     "abilities": [
-      "Cartoon dodge",
-      "Improvisation"
+      "Dream world",
+      "Improvisation",
+      "Brotherly teamwork"
     ],
-    "resources": {},
+    "resources": {
+      "Imagination": 100
+    },
     "customHealth": true,
-    "designStatus": "custom crossover balance v1",
+    "designStatus": "origin-inspired custom design; mechanics not yet implemented",
     "moveSpeed": 250,
     "attack": {
       "name": "Cartoon slap",
@@ -155,7 +158,13 @@
     "unlock": {
       "method": "starter"
     },
-    "initiallyCorrupted": false
+    "initiallyCorrupted": false,
+    "mechanics": [
+      "Dream world: enter a temporary alternate stage for 5 seconds.",
+      "Improvisation: turn nearby props into traversal tools.",
+      "Brotherly teamwork: bonus imagination when Darwin is on the team."
+    ],
+    "inspiration": "The Dream; The Sidekick"
   },
   {
     "name": "Dandy",
@@ -346,15 +355,18 @@
   {
     "name": "SMG4",
     "source": "SMG4",
-    "healthType": "custom",
+    "healthType": "hearts",
     "startingHealth": 5,
     "abilities": [
+      "Collect memes",
       "Meme creation",
-      "Meme energy"
+      "Comedy Zone"
     ],
-    "resources": {},
+    "resources": {
+      "Meme energy": 100
+    },
     "customHealth": true,
-    "designStatus": "custom crossover balance v1",
+    "designStatus": "origin-inspired custom design; mechanics not yet implemented",
     "moveSpeed": 240,
     "attack": {
       "name": "Meme toss",
@@ -370,23 +382,30 @@
     "unlock": {
       "method": "recruitment"
     },
-    "initiallyCorrupted": true
+    "initiallyCorrupted": true,
+    "mechanics": [
+      "Collect memes: gain 20 energy from meme pickups.",
+      "Meme creation: spend 30 energy to summon a temporary helper.",
+      "Comedy Zone: spend 100 energy to alter nearby scenery."
+    ],
+    "inspiration": "SMG4 Meme Factory"
   },
   {
     "name": "Mr. Puzzles",
     "source": "SMG4",
-    "healthType": "custom",
+    "healthType": "hearts",
     "startingHealth": 5,
     "abilities": [
-      "TV manipulation",
-      "Teleport",
-      "Creative Control"
+      "Channel change",
+      "Broadcast",
+      "Creative Control",
+      "Set disruption"
     ],
     "resources": {
-      "ratingMax": 5
+      "Audience rating": 5
     },
     "customHealth": true,
-    "designStatus": "custom crossover balance v1",
+    "designStatus": "origin-inspired custom design; mechanics not yet implemented",
     "moveSpeed": 220,
     "attack": {
       "name": "TV static",
@@ -402,20 +421,30 @@
     "unlock": {
       "method": "recruitment"
     },
-    "initiallyCorrupted": true
+    "initiallyCorrupted": true,
+    "mechanics": [
+      "Channel change: switch between themed stage rules.",
+      "Broadcast: gain 0.5 stars per completed scene.",
+      "Creative Control: requires 5 stars; reshape stage for 8 seconds.",
+      "Set disruption: lose 0.5 stars when interrupted."
+    ],
+    "inspiration": "PUZZLEVISION"
   },
   {
     "name": "Mickey Mouse",
-    "source": "Epic Mickey",
-    "healthType": "custom",
+    "source": "Mickey Mouse cartoons",
+    "healthType": "hearts",
     "startingHealth": 5,
     "abilities": [
-      "Paint",
-      "Thinner"
+      "Sorcerer's Apprentice",
+      "Cartoon improvisation",
+      "Musical timing"
     ],
-    "resources": {},
+    "resources": {
+      "Imagination": 100
+    },
     "customHealth": true,
-    "designStatus": "custom crossover balance v1",
+    "designStatus": "origin-inspired custom design; mechanics not yet implemented",
     "moveSpeed": 240,
     "attack": {
       "name": "Paint",
@@ -431,7 +460,13 @@
     "unlock": {
       "method": "recruitment"
     },
-    "initiallyCorrupted": true
+    "initiallyCorrupted": true,
+    "mechanics": [
+      "Sorcerer's Apprentice: animate a broom helper for 10 seconds.",
+      "Cartoon improvisation: interact with stage props.",
+      "Musical timing: activate rhythm switches."
+    ],
+    "inspiration": "Fantasia; classic cartoons"
   },
   {
     "name": "Boris",
@@ -466,15 +501,18 @@
   {
     "name": "Darwin",
     "source": "The Amazing World of Gumball",
-    "healthType": "custom",
+    "healthType": "hearts",
     "startingHealth": 5,
     "abilities": [
       "Swim",
-      "Cartoon dodge"
+      "Fish agility",
+      "Brotherly teamwork"
     ],
-    "resources": {},
+    "resources": {
+      "Stamina": 100
+    },
     "customHealth": true,
-    "designStatus": "custom crossover balance v1",
+    "designStatus": "origin-inspired custom design; mechanics not yet implemented",
     "moveSpeed": 280,
     "attack": {
       "name": "Tail slap",
@@ -490,24 +528,30 @@
     "unlock": {
       "method": "recruitment"
     },
-    "initiallyCorrupted": true
+    "initiallyCorrupted": true,
+    "mechanics": [
+      "Swim: move freely underwater.",
+      "Fish agility: pass through narrow water passages.",
+      "Brotherly teamwork: recover stamina faster with Gumball on the team."
+    ],
+    "inspiration": "The Amazing World of Gumball"
   },
   {
     "name": "Finn",
-    "source": "MultiVersus",
-    "healthType": "percentage",
-    "startingHealth": 0,
+    "source": "Adventure Time",
+    "healthType": "hearts",
+    "startingHealth": 6,
     "abilities": [
-      "Sword combo",
-      "High five",
-      "Backpack",
-      "Shop"
+      "Adventure gear",
+      "Heroic rescue",
+      "Grass Sword",
+      "Mechanical arm"
     ],
     "resources": {
-      "coins": 100
+      "Courage": 100
     },
     "customHealth": false,
-    "designStatus": "custom crossover balance v1",
+    "designStatus": "origin-inspired custom design; mechanics not yet implemented",
     "moveSpeed": 260,
     "attack": {
       "name": "Sword combo",
@@ -519,25 +563,35 @@
       "damage": 40,
       "cooldownSeconds": 7
     },
-    "defeatPercent": 150,
+    "defeatPercent": null,
     "unlock": {
       "method": "recruitment"
     },
-    "initiallyCorrupted": true
+    "initiallyCorrupted": true,
+    "mechanics": [
+      "Adventure gear: equip found swords and shields.",
+      "Heroic rescue: gain courage for helping allies.",
+      "Grass Sword: unlock as a story equipment upgrade.",
+      "Mechanical arm: unlock alternate traversal tools."
+    ],
+    "inspiration": "Adventure Time series"
   },
   {
     "name": "Jake",
-    "source": "MultiVersus",
-    "healthType": "percentage",
-    "startingHealth": 0,
+    "source": "Adventure Time",
+    "healthType": "hearts",
+    "startingHealth": 8,
     "abilities": [
-      "Stretch",
-      "Shape shift",
-      "Quick kicks"
+      "Stretch bridge",
+      "Giant form",
+      "Key hand",
+      "Rest"
     ],
-    "resources": {},
+    "resources": {
+      "Elastic stamina": 100
+    },
     "customHealth": false,
-    "designStatus": "custom crossover balance v1",
+    "designStatus": "origin-inspired custom design; mechanics not yet implemented",
     "moveSpeed": 230,
     "attack": {
       "name": "Stretch punch",
@@ -549,24 +603,34 @@
       "damage": 35,
       "cooldownSeconds": 7
     },
-    "defeatPercent": 150,
+    "defeatPercent": null,
     "unlock": {
       "method": "recruitment"
     },
-    "initiallyCorrupted": true
+    "initiallyCorrupted": true,
+    "mechanics": [
+      "Stretch bridge: span gaps up to 240 px; drains 20 stamina/s.",
+      "Giant form: enlarge for 5 seconds; costs 40 stamina.",
+      "Key hand: open compatible locks.",
+      "Rest: recover 15 stamina/s while not stretched."
+    ],
+    "inspiration": "The Limit; Candy Streets; stretchy powers"
   },
   {
     "name": "Nigel Thornberry",
-    "source": "Nickelodeon All-Star Brawl",
-    "healthType": "percentage",
-    "startingHealth": 0,
+    "source": "The Wild Thornberrys",
+    "healthType": "hearts",
+    "startingHealth": 5,
     "abilities": [
-      "Animal-inspired moves",
-      "Slime"
+      "Observe wildlife",
+      "Field expertise",
+      "Documentary camera"
     ],
-    "resources": {},
+    "resources": {
+      "Field notes": 10
+    },
     "customHealth": false,
-    "designStatus": "custom crossover balance v1",
+    "designStatus": "origin-inspired custom design; mechanics not yet implemented",
     "moveSpeed": 250,
     "attack": {
       "name": "Animal strike",
@@ -578,24 +642,34 @@
       "damage": 40,
       "cooldownSeconds": 6
     },
-    "defeatPercent": 150,
+    "defeatPercent": null,
     "unlock": {
       "method": "recruitment"
     },
-    "initiallyCorrupted": true
+    "initiallyCorrupted": true,
+    "mechanics": [
+      "Observe wildlife: identify nearby creatures and gain notes.",
+      "Field expertise: reveal safe routes and animal behaviour.",
+      "Documentary camera: record discoveries for exploration rewards."
+    ],
+    "inspiration": "The Wild Thornberrys"
   },
   {
     "name": "SpongeBob",
-    "source": "Nickelodeon All-Star Brawl",
-    "healthType": "percentage",
-    "startingHealth": 0,
+    "source": "SpongeBob SquarePants",
+    "healthType": "hearts",
+    "startingHealth": 6,
     "abilities": [
-      "Bubble moves",
-      "Jellyfish moves"
+      "Bubble blowing",
+      "Jellyfishing",
+      "Absorb water",
+      "Krabby Patty"
     ],
-    "resources": {},
+    "resources": {
+      "Bubble supply": 100
+    },
     "customHealth": false,
-    "designStatus": "custom crossover balance v1",
+    "designStatus": "origin-inspired custom design; mechanics not yet implemented",
     "moveSpeed": 260,
     "attack": {
       "name": "Bubble blow",
@@ -607,10 +681,17 @@
       "damage": 45,
       "cooldownSeconds": 6
     },
-    "defeatPercent": 150,
+    "defeatPercent": null,
     "unlock": {
       "method": "recruitment"
     },
-    "initiallyCorrupted": true
+    "initiallyCorrupted": true,
+    "mechanics": [
+      "Bubble blowing: create floating platforms and temporary bubble traps.",
+      "Jellyfishing: collect jellyfish with a net.",
+      "Absorb water: restore one health in water after 10 seconds.",
+      "Krabby Patty: prepare food at cooking stations."
+    ],
+    "inspiration": "SpongeBob SquarePants"
   }
 ]
