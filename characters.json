@@ -1,0 +1,293 @@
+[
+  {
+    "name": "Cuphead",
+    "source": "Cuphead",
+    "healthType": "hits",
+    "startingHealth": 3,
+    "abilities": [
+      "Jump",
+      "Dash",
+      "Parry",
+      "EX",
+      "Super"
+    ],
+    "resources": {
+      "superCards": 5
+    },
+    "verification": "provisional",
+    "customHealth": false
+  },
+  {
+    "name": "Baldi",
+    "source": "Baldi's Basics",
+    "healthType": "custom",
+    "startingHealth": 5,
+    "abilities": [
+      "Sound tracking",
+      "Periodic movement",
+      "Anger"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": true
+  },
+  {
+    "name": "Mugman",
+    "source": "Cuphead",
+    "healthType": "hits",
+    "startingHealth": 3,
+    "abilities": [
+      "Jump",
+      "Dash",
+      "Parry",
+      "EX",
+      "Super"
+    ],
+    "resources": {
+      "superCards": 5
+    },
+    "verification": "partially source checked",
+    "customHealth": false
+  },
+  {
+    "name": "Bendy",
+    "source": "Bendy series",
+    "healthType": "custom",
+    "startingHealth": 5,
+    "abilities": [
+      "Ink movement",
+      "Ink form"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": true
+  },
+  {
+    "name": "Gumball",
+    "source": "The Amazing World of Gumball",
+    "healthType": "custom",
+    "startingHealth": 5,
+    "abilities": [
+      "Cartoon dodge",
+      "Improvisation"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": true
+  },
+  {
+    "name": "Dandy",
+    "source": "Dandy's World",
+    "healthType": "custom",
+    "startingHealth": 3,
+    "abilities": [
+      "Shop",
+      "Trade tapes"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": true
+  },
+  {
+    "name": "Sprout",
+    "source": "Dandy's World",
+    "healthType": "hearts",
+    "startingHealth": 2,
+    "abilities": [
+      "Baked Sweets",
+      "Overprotective"
+    ],
+    "resources": {
+      "stamina": 200,
+      "tapeCost": 100,
+      "cooldown": 100
+    },
+    "verification": "partially source checked",
+    "customHealth": false
+  },
+  {
+    "name": "Vee",
+    "source": "Dandy's World",
+    "healthType": "hearts",
+    "startingHealth": 2,
+    "abilities": [
+      "Mic Check",
+      "Camera Hijack"
+    ],
+    "resources": {
+      "stamina": 150,
+      "cooldown": 50,
+      "revealSeconds": 5
+    },
+    "verification": "partially source checked",
+    "customHealth": false
+  },
+  {
+    "name": "Mario",
+    "source": "Super Mario",
+    "healthType": "power-state",
+    "startingHealth": null,
+    "abilities": [
+      "Jump",
+      "Stomp",
+      "Power-ups"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": false
+  },
+  {
+    "name": "Luigi",
+    "source": "Super Mario",
+    "healthType": "power-state",
+    "startingHealth": null,
+    "abilities": [
+      "High jump",
+      "Stomp",
+      "Power-ups"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": false
+  },
+  {
+    "name": "Kirby",
+    "source": "Kirby",
+    "healthType": "custom",
+    "startingHealth": 6,
+    "abilities": [
+      "Inhale",
+      "Copy",
+      "Float"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": true
+  },
+  {
+    "name": "SMG4",
+    "source": "SMG4",
+    "healthType": "custom",
+    "startingHealth": 5,
+    "abilities": [
+      "Meme creation",
+      "Meme energy"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": true
+  },
+  {
+    "name": "Mr. Puzzles",
+    "source": "SMG4",
+    "healthType": "custom",
+    "startingHealth": 5,
+    "abilities": [
+      "TV manipulation",
+      "Teleport",
+      "Creative Control"
+    ],
+    "resources": {
+      "ratingMax": 5
+    },
+    "verification": "partially source checked",
+    "customHealth": true
+  },
+  {
+    "name": "Mickey Mouse",
+    "source": "Epic Mickey",
+    "healthType": "custom",
+    "startingHealth": 5,
+    "abilities": [
+      "Paint",
+      "Thinner"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": true
+  },
+  {
+    "name": "Boris",
+    "source": "Boris and the Dark Survival",
+    "healthType": "custom",
+    "startingHealth": 5,
+    "abilities": [
+      "Sprint",
+      "Hide",
+      "Collect supplies"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": true
+  },
+  {
+    "name": "Darwin",
+    "source": "The Amazing World of Gumball",
+    "healthType": "custom",
+    "startingHealth": 5,
+    "abilities": [
+      "Swim",
+      "Cartoon dodge"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": true
+  },
+  {
+    "name": "Finn",
+    "source": "MultiVersus",
+    "healthType": "percentage",
+    "startingHealth": 0,
+    "abilities": [
+      "Sword combo",
+      "High five",
+      "Backpack",
+      "Shop"
+    ],
+    "resources": {
+      "coins": 100
+    },
+    "verification": "partially source checked",
+    "customHealth": false
+  },
+  {
+    "name": "Jake",
+    "source": "MultiVersus",
+    "healthType": "percentage",
+    "startingHealth": 0,
+    "abilities": [
+      "Stretch",
+      "Shape shift",
+      "Quick kicks"
+    ],
+    "resources": {},
+    "verification": "partially source checked",
+    "customHealth": false
+  },
+  {
+    "name": "Nigel Thornberry",
+    "source": "Nickelodeon All-Star Brawl",
+    "healthType": "percentage",
+    "startingHealth": 0,
+    "abilities": [
+      "Animal-inspired moves",
+      "Slime"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": false
+  },
+  {
+    "name": "SpongeBob",
+    "source": "Nickelodeon All-Star Brawl",
+    "healthType": "percentage",
+    "startingHealth": 0,
+    "abilities": [
+      "Bubble moves",
+      "Jellyfish moves"
+    ],
+    "resources": {},
+    "verification": "provisional",
+    "customHealth": false
+  }
+]
