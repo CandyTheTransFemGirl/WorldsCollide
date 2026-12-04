@@ -1,0 +1,43 @@
+{
+  "story": {
+    "villainIdentity": null,
+    "allLockedCharactersControlled": true,
+    "corruptionChangesStats": false,
+    "unlockRemovesCorruption": true
+  },
+  "bosses": [
+    {
+      "level": "1-5",
+      "name": "Corrupted Cuphead",
+      "character": "Cuphead",
+      "stats": "normal",
+      "abilities": "normal",
+      "unlock": "Cuphead"
+    },
+    {
+      "level": "2-5",
+      "name": "Corrupted Baldi",
+      "character": "Baldi",
+      "stats": "normal",
+      "abilities": "normal",
+      "unlock": "Baldi"
+    },
+    {
+      "level": "3-5",
+      "name": "Corrupted Dandy",
+      "character": "Dandy",
+      "stats": "normal",
+      "abilities": "normal",
+      "unlock": "Dandy"
+    }
+  ],
+  "lastCharacterUnlockLevel": "3-5",
+  "shop": {
+    "sellsCharacters": false
+  },
+  "recruitment": {
+    "enabled": true,
+    "odds": null,
+    "currency": null
+  }
+}
