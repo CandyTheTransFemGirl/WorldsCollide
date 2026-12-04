@@ -1,0 +1,15 @@
+{
+  "player": "ChatGPT",
+  "owned": [
+    2,
+    4
+  ],
+  "team": [
+    2,
+    4
+  ],
+  "coins": 0,
+  "adventureCompleted": [],
+  "inventory": [],
+  "mail": []
+}
