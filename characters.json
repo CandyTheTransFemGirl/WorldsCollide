@@ -27,7 +27,12 @@
       "damage": 35,
       "cooldownSeconds": 4
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "adventure",
+      "level": "1-5"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Baldi",
@@ -53,7 +58,12 @@
       "damage": 0,
       "cooldownSeconds": 8
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "adventure",
+      "level": "2-5"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Mugman",
@@ -83,7 +93,11 @@
       "damage": 35,
       "cooldownSeconds": 4
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "starter"
+    },
+    "initiallyCorrupted": false
   },
   {
     "name": "Bendy",
@@ -108,7 +122,11 @@
       "damage": 40,
       "cooldownSeconds": 8
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Gumball",
@@ -133,7 +151,11 @@
       "damage": 30,
       "cooldownSeconds": 7
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "starter"
+    },
+    "initiallyCorrupted": false
   },
   {
     "name": "Dandy",
@@ -158,7 +180,12 @@
       "damage": 0,
       "cooldownSeconds": 12
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "adventure",
+      "level": "3-5"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Sprout",
@@ -187,7 +214,11 @@
       "damage": 0,
       "cooldownSeconds": 100
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Vee",
@@ -216,7 +247,11 @@
       "damage": 0,
       "cooldownSeconds": 50
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Mario",
@@ -242,7 +277,11 @@
       "damage": 40,
       "cooldownSeconds": 6
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Luigi",
@@ -268,7 +307,11 @@
       "damage": 40,
       "cooldownSeconds": 6
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Kirby",
@@ -294,7 +337,11 @@
       "damage": 35,
       "cooldownSeconds": 7
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "SMG4",
@@ -319,7 +366,11 @@
       "damage": 45,
       "cooldownSeconds": 8
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Mr. Puzzles",
@@ -347,7 +398,11 @@
       "damage": 50,
       "cooldownSeconds": 10
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Mickey Mouse",
@@ -372,7 +427,11 @@
       "damage": 40,
       "cooldownSeconds": 7
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Boris",
@@ -398,7 +457,11 @@
       "damage": 0,
       "cooldownSeconds": 8
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Darwin",
@@ -423,7 +486,11 @@
       "damage": 30,
       "cooldownSeconds": 6
     },
-    "defeatPercent": null
+    "defeatPercent": null,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Finn",
@@ -452,7 +519,11 @@
       "damage": 40,
       "cooldownSeconds": 7
     },
-    "defeatPercent": 150
+    "defeatPercent": 150,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Jake",
@@ -478,7 +549,11 @@
       "damage": 35,
       "cooldownSeconds": 7
     },
-    "defeatPercent": 150
+    "defeatPercent": 150,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "Nigel Thornberry",
@@ -503,7 +578,11 @@
       "damage": 40,
       "cooldownSeconds": 6
     },
-    "defeatPercent": 150
+    "defeatPercent": 150,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   },
   {
     "name": "SpongeBob",
@@ -528,6 +607,10 @@
       "damage": 45,
       "cooldownSeconds": 6
     },
-    "defeatPercent": 150
+    "defeatPercent": 150,
+    "unlock": {
+      "method": "recruitment"
+    },
+    "initiallyCorrupted": true
   }
 ]
