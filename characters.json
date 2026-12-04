@@ -14,8 +14,20 @@
     "resources": {
       "superCards": 5
     },
-    "verification": "provisional",
-    "customHealth": false
+    "customHealth": false,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 260,
+    "attack": {
+      "name": "Peashot",
+      "damage": 12,
+      "intervalSeconds": 0.22
+    },
+    "special": {
+      "name": "EX blast",
+      "damage": 35,
+      "cooldownSeconds": 4
+    },
+    "defeatPercent": null
   },
   {
     "name": "Baldi",
@@ -28,8 +40,20 @@
       "Anger"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": true
+    "customHealth": true,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 180,
+    "attack": {
+      "name": "Ruler",
+      "damage": 35,
+      "intervalSeconds": 1.2
+    },
+    "special": {
+      "name": "Anger speed boost",
+      "damage": 0,
+      "cooldownSeconds": 8
+    },
+    "defeatPercent": null
   },
   {
     "name": "Mugman",
@@ -46,21 +70,45 @@
     "resources": {
       "superCards": 5
     },
-    "verification": "partially source checked",
-    "customHealth": false
+    "customHealth": false,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 260,
+    "attack": {
+      "name": "Peashot",
+      "damage": 12,
+      "intervalSeconds": 0.22
+    },
+    "special": {
+      "name": "EX blast",
+      "damage": 35,
+      "cooldownSeconds": 4
+    },
+    "defeatPercent": null
   },
   {
     "name": "Bendy",
     "source": "Bendy series",
     "healthType": "custom",
-    "startingHealth": 5,
+    "startingHealth": 6,
     "abilities": [
       "Ink movement",
       "Ink form"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": true
+    "customHealth": true,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 240,
+    "attack": {
+      "name": "Ink swipe",
+      "damage": 22,
+      "intervalSeconds": 0.6
+    },
+    "special": {
+      "name": "Ink surge",
+      "damage": 40,
+      "cooldownSeconds": 8
+    },
+    "defeatPercent": null
   },
   {
     "name": "Gumball",
@@ -72,21 +120,45 @@
       "Improvisation"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": true
+    "customHealth": true,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 250,
+    "attack": {
+      "name": "Cartoon slap",
+      "damage": 18,
+      "intervalSeconds": 0.45
+    },
+    "special": {
+      "name": "Cartoon bounce",
+      "damage": 30,
+      "cooldownSeconds": 7
+    },
+    "defeatPercent": null
   },
   {
     "name": "Dandy",
     "source": "Dandy's World",
     "healthType": "custom",
-    "startingHealth": 3,
+    "startingHealth": 4,
     "abilities": [
       "Shop",
       "Trade tapes"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": true
+    "customHealth": true,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 190,
+    "attack": {
+      "name": "Flower toss",
+      "damage": 15,
+      "intervalSeconds": 0.8
+    },
+    "special": {
+      "name": "Tape shop",
+      "damage": 0,
+      "cooldownSeconds": 12
+    },
+    "defeatPercent": null
   },
   {
     "name": "Sprout",
@@ -102,8 +174,20 @@
       "tapeCost": 100,
       "cooldown": 100
     },
-    "verification": "partially source checked",
-    "customHealth": false
+    "customHealth": false,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 220,
+    "attack": {
+      "name": "Seed toss",
+      "damage": 10,
+      "intervalSeconds": 0.8
+    },
+    "special": {
+      "name": "Baked Sweets",
+      "damage": 0,
+      "cooldownSeconds": 100
+    },
+    "defeatPercent": null
   },
   {
     "name": "Vee",
@@ -119,36 +203,72 @@
       "cooldown": 50,
       "revealSeconds": 5
     },
-    "verification": "partially source checked",
-    "customHealth": false
+    "customHealth": false,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 210,
+    "attack": {
+      "name": "Microphone pulse",
+      "damage": 14,
+      "intervalSeconds": 0.6
+    },
+    "special": {
+      "name": "Mic Check",
+      "damage": 0,
+      "cooldownSeconds": 50
+    },
+    "defeatPercent": null
   },
   {
     "name": "Mario",
     "source": "Super Mario",
     "healthType": "power-state",
-    "startingHealth": null,
+    "startingHealth": 2,
     "abilities": [
       "Jump",
       "Stomp",
       "Power-ups"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": false
+    "customHealth": false,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 270,
+    "attack": {
+      "name": "Stomp",
+      "damage": 25,
+      "intervalSeconds": 0.55
+    },
+    "special": {
+      "name": "Fireball",
+      "damage": 40,
+      "cooldownSeconds": 6
+    },
+    "defeatPercent": null
   },
   {
     "name": "Luigi",
     "source": "Super Mario",
     "healthType": "power-state",
-    "startingHealth": null,
+    "startingHealth": 2,
     "abilities": [
       "High jump",
       "Stomp",
       "Power-ups"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": false
+    "customHealth": false,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 250,
+    "attack": {
+      "name": "High jump stomp",
+      "damage": 25,
+      "intervalSeconds": 0.6
+    },
+    "special": {
+      "name": "Fireball",
+      "damage": 40,
+      "cooldownSeconds": 6
+    },
+    "defeatPercent": null
   },
   {
     "name": "Kirby",
@@ -161,8 +281,20 @@
       "Float"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": true
+    "customHealth": true,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 230,
+    "attack": {
+      "name": "Inhale",
+      "damage": 20,
+      "intervalSeconds": 0.5
+    },
+    "special": {
+      "name": "Copy ability",
+      "damage": 35,
+      "cooldownSeconds": 7
+    },
+    "defeatPercent": null
   },
   {
     "name": "SMG4",
@@ -174,8 +306,20 @@
       "Meme energy"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": true
+    "customHealth": true,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 240,
+    "attack": {
+      "name": "Meme toss",
+      "damage": 18,
+      "intervalSeconds": 0.5
+    },
+    "special": {
+      "name": "Meme burst",
+      "damage": 45,
+      "cooldownSeconds": 8
+    },
+    "defeatPercent": null
   },
   {
     "name": "Mr. Puzzles",
@@ -190,8 +334,20 @@
     "resources": {
       "ratingMax": 5
     },
-    "verification": "partially source checked",
-    "customHealth": true
+    "customHealth": true,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 220,
+    "attack": {
+      "name": "TV static",
+      "damage": 20,
+      "intervalSeconds": 0.6
+    },
+    "special": {
+      "name": "Creative Control",
+      "damage": 50,
+      "cooldownSeconds": 10
+    },
+    "defeatPercent": null
   },
   {
     "name": "Mickey Mouse",
@@ -203,22 +359,46 @@
       "Thinner"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": true
+    "customHealth": true,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 240,
+    "attack": {
+      "name": "Paint",
+      "damage": 16,
+      "intervalSeconds": 0.35
+    },
+    "special": {
+      "name": "Thinner",
+      "damage": 40,
+      "cooldownSeconds": 7
+    },
+    "defeatPercent": null
   },
   {
     "name": "Boris",
     "source": "Boris and the Dark Survival",
     "healthType": "custom",
-    "startingHealth": 5,
+    "startingHealth": 4,
     "abilities": [
       "Sprint",
       "Hide",
       "Collect supplies"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": true
+    "customHealth": true,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 250,
+    "attack": {
+      "name": "Tool swipe",
+      "damage": 12,
+      "intervalSeconds": 0.7
+    },
+    "special": {
+      "name": "Hide",
+      "damage": 0,
+      "cooldownSeconds": 8
+    },
+    "defeatPercent": null
   },
   {
     "name": "Darwin",
@@ -230,8 +410,20 @@
       "Cartoon dodge"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": true
+    "customHealth": true,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 280,
+    "attack": {
+      "name": "Tail slap",
+      "damage": 15,
+      "intervalSeconds": 0.4
+    },
+    "special": {
+      "name": "Water dash",
+      "damage": 30,
+      "cooldownSeconds": 6
+    },
+    "defeatPercent": null
   },
   {
     "name": "Finn",
@@ -247,8 +439,20 @@
     "resources": {
       "coins": 100
     },
-    "verification": "partially source checked",
-    "customHealth": false
+    "customHealth": false,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 260,
+    "attack": {
+      "name": "Sword combo",
+      "damage": 20,
+      "intervalSeconds": 0.45
+    },
+    "special": {
+      "name": "Backpack spin",
+      "damage": 40,
+      "cooldownSeconds": 7
+    },
+    "defeatPercent": 150
   },
   {
     "name": "Jake",
@@ -261,8 +465,20 @@
       "Quick kicks"
     ],
     "resources": {},
-    "verification": "partially source checked",
-    "customHealth": false
+    "customHealth": false,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 230,
+    "attack": {
+      "name": "Stretch punch",
+      "damage": 22,
+      "intervalSeconds": 0.55
+    },
+    "special": {
+      "name": "Shape shift",
+      "damage": 35,
+      "cooldownSeconds": 7
+    },
+    "defeatPercent": 150
   },
   {
     "name": "Nigel Thornberry",
@@ -274,8 +490,20 @@
       "Slime"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": false
+    "customHealth": false,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 250,
+    "attack": {
+      "name": "Animal strike",
+      "damage": 18,
+      "intervalSeconds": 0.4
+    },
+    "special": {
+      "name": "Slime burst",
+      "damage": 40,
+      "cooldownSeconds": 6
+    },
+    "defeatPercent": 150
   },
   {
     "name": "SpongeBob",
@@ -287,7 +515,19 @@
       "Jellyfish moves"
     ],
     "resources": {},
-    "verification": "provisional",
-    "customHealth": false
+    "customHealth": false,
+    "designStatus": "custom crossover balance v1",
+    "moveSpeed": 260,
+    "attack": {
+      "name": "Bubble blow",
+      "damage": 17,
+      "intervalSeconds": 0.35
+    },
+    "special": {
+      "name": "Jellyfish swing",
+      "damage": 45,
+      "cooldownSeconds": 6
+    },
+    "defeatPercent": 150
   }
 ]
